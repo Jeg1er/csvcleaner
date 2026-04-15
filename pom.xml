@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>leafiocsvredactor</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!-- JavaFX -->
+        <dependency>
+            <groupId>org.openjfx</groupId>
+            <artifactId>javafx-controls</artifactId>
+            <version>21.0.6</version>
+        </dependency>
+        <dependency>
+            <groupId>org.openjfx</groupId>
+            <artifactId>javafx-fxml</artifactId>
+            <version>21.0.6</version>
+        </dependency>
+
+        <!-- ControlsFX -->
+        <dependency>
+            <groupId>org.controlsfx</groupId>
+            <artifactId>controlsfx</artifactId>
+            <version>11.2.1</version>
+        </dependency>
+
+        <!-- Apache POI -->
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi</artifactId>
+            <version>5.2.5</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>5.2.5</version>
+        </dependency>
+    </dependencies>
+
+<!--    <build>-->
+<!--        <plugins>-->
+<!--            &lt;!&ndash; JavaFX plugin &ndash;&gt;-->
+<!--            <plugin>-->
+<!--                <groupId>org.openjfx</groupId>-->
+<!--                <artifactId>javafx-maven-plugin</artifactId>-->
+<!--                <version>0.0.8</version>-->
+
+<!--                <configuration>-->
+<!--                    &lt;!&ndash; главный класс &ndash;&gt;-->
+<!--                    <mainClass>com.example.leafiocsvredactor.HelloApplication</mainClass>-->
+<!--                </configuration>-->
+
+<!--                <executions>-->
+<!--                    <execution>-->
+<!--                        <id>make-app</id>-->
+<!--                        <goals>-->
+<!--                            <goal>jpackage</goal>-->
+<!--                        </goals>-->
+<!--                        <configuration>-->
+<!--                            &lt;!&ndash; тип артефакта на macOS &ndash;&gt;-->
+<!--                            <type>app-image</type>-->
+<!--                            <name>CSV Excel Cleaner</name>-->
+<!--                            <dest>target/dist</dest>-->
+
+<!--                            &lt;!&ndash; опции JVM для нашего SAX-кода &ndash;&gt;-->
+<!--                            <javaOptions>-->
+<!--                                <javaOption>-Djdk.xml.entityExpansionLimit=0</javaOption>-->
+<!--                                <javaOption>-Djdk.xml.totalEntitySizeLimit=0</javaOption>-->
+<!--                                <javaOption>-Djdk.xml.maxGeneralEntitySizeLimit=0</javaOption>-->
+<!--                                <javaOption>&#45;&#45;enable-native-access=javafx.graphics</javaOption>-->
+<!--                            </javaOptions>-->
+
+<!--                            &lt;!&ndash; иконка (опционально) &ndash;&gt;-->
+<!--                            &lt;!&ndash; <icon>src/main/resources/icon.icns</icon> &ndash;&gt;-->
+<!--                        </configuration>-->
+<!--                    </execution>-->
+<!--                </executions>-->
+<!--            </plugin>-->
+
+<!--
+<!-            <plugin>-->
+<!--                <groupId>org.apache.maven.plugins</groupId>-->
+<!--                <artifactId>maven-dependency-plugin</artifactId>-->
+<!--                <version>3.6.1</version>-->
+<!--                <executions>-->
+<!--                    <execution>-->
+<!--                        <id>force-newer-commons-compress</id>-->
+<!--                        <goals><goal>copy</goal></goals>-->
+<!--                        <configuration>-->
+<!--                            <artifactItems>-->
+<!--                                <artifactItem>-->
+<!--                                    <groupId>org.apache.commons</groupId>-->
+<!--                                    <artifactId>commons-compress</artifactId>-->
+<!--                                    <version>1.26.2</version>-->
+<!--                                </artifactItem>-->
+<!--                            </artifactItems>-->
+<!--                        </configuration>-->
+<!--                    </execution>-->
+<!--                </executions>-->
+<!--            </plugin>-->
+<!--        </plugins>-->
+<!--    </build>-->
+
+
+
+</project>
